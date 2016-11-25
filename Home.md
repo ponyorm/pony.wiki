@@ -1,1 +1,1 @@
-[SQL statements represented in PonyORM](SQL-statements-represented-in-PonyORM.md)
+[SQL statements represented in PonyORM](SQL-statements-represented-in-PonyORM)
