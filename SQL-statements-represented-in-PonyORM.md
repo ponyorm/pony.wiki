@@ -1,4 +1,5 @@
-Welcome to the pony wiki!
+This pages lists some commonly used SQL stuff, and how that would work with pony.
+Feel free to improve this list yourself!
 
 
 ### `LIMIT 50`
