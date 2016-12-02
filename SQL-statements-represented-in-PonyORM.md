@@ -20,3 +20,16 @@ select(
   t in Tag if t.string.lower() == "TestText".lower()
 )
 ```
+
+### `DELETE`
+```python
+delete(o for o in Order if o.status == 'CANCELLED')
+```
+
+>##### NOT CONFIRMED WORKING:
+>Or with an instance:
+>```python
+user = User.get(id=1234)
+User.delete(user)
+```
+[Docs](https://docs.ponyorm.com/api_reference.html?highlight=delete#delete)
