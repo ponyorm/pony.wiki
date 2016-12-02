@@ -7,14 +7,21 @@ Feel free to improve this list yourself!
 delete(o for o in Order if o.status == 'CANCELLED')
 ```
 
+```python
+user = User.get(id=1234)
+user.delete()
+```
+[Pony Docs](https://docs.ponyorm.com/api_reference.html#Entity.delete)
+
 >##### NOT CONFIRMED WORKING:
 >Or with an instance:
 >```python
 user = User.get(id=1234)
 User.delete(user)
 ```
+>[Pony Docs](https://docs.ponyorm.com/api_reference.html?highlight=delete#delete) 
 
-[Pony Docs](https://docs.ponyorm.com/api_reference.html?highlight=delete#delete) | [Postgres Docs](https://www.postgresql.org/docs/8.3/static/sql-delete.html)
+[Postgres Docs](https://www.postgresql.org/docs/8.3/static/sql-delete.html)
 
 
 ### `LIMIT 50`
