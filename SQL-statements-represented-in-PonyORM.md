@@ -3,10 +3,13 @@ Feel free to improve this list yourself!
 
 
 ### `DELETE`
+##### by query
 ```python
 delete(o for o in Order if o.status == 'CANCELLED')
 ```
+[Pony Docs](https://docs.ponyorm.com/api_reference.html?highlight=delete#delete) 
 
+##### with existing instance
 ```python
 user = User.get(id=1234)
 user.delete()
@@ -19,7 +22,7 @@ user.delete()
 user = User.get(id=1234)
 User.delete(user)
 ```
->[Pony Docs](https://docs.ponyorm.com/api_reference.html?highlight=delete#delete) 
+
 
 [Postgres Docs](https://www.postgresql.org/docs/8.3/static/sql-delete.html)
 
