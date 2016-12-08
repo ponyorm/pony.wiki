@@ -40,6 +40,14 @@ User.delete(user)
 ```
 [Postgres Docs](https://www.postgresql.org/docs/8.3/static/queries-limit.html)
 
+### `UNIQUE ("a", "b")`
+```python
+class Example(db.Entity):
+    a = Required(str)
+    b = Optional(int)
+    composite_key(a, b)
+```
+[Pony Docs](https://docs.ponyorm.com/api_reference.html#composite-primary-and-secondary-keys)
 
 ### `lower(column)` Lowercase text column
 ```python
