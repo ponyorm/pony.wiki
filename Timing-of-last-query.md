@@ -7,8 +7,8 @@ stats = db.local_stats[db.last_sql]
 
 # Print it
 logger.debug(
-    "QUERY STATS:\nTook {sum_time} second(s), Executed {db_count} time(s).".format(
-       sum_time=stats.sum_tine, db_count=stats.db_count
+    "QUERY STATS:\nTook {avg_time} second(s), Executed {db_count} time(s).".format(
+       avg_time=stats.avg_time, db_count=stats.db_count
     )
 )
 
@@ -22,5 +22,5 @@ logger.debug(
 
 As one-liner this would be equivalent:
 ```python
-logger.debug("QUERY STATS:\nTook {s.sum_time}, Executed {s.db_count} time(s).".format(s=db.local_stats[db.last_sql]))
+logger.debug("QUERY STATS:\nTook {s.avg_time}, Executed {s.db_count} time(s).".format(s=db.local_stats[db.last_sql]))
 ```
