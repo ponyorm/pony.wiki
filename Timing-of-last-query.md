@@ -19,3 +19,8 @@ logger.debug(
 > QUERY STATS:
 > Took 1.4071071147918701 second(s), Executed 2 time(s).
 > ```
+
+As one-liner this would be equivalent:
+```python
+logger.debug("QUERY STATS:\nTook {s.sum_time}, Executed {s.db_count} time(s).".format(s=db.local_stats[db.last_sql]))
+```
